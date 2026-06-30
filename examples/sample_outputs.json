@@ -1,0 +1,20 @@
+[
+  {
+    "input": 1,
+    "output": {
+      "name": "John Smith",
+      "email": "johnsmith@gmail.com",
+      "age": 25,
+      "city": "Chicago"
+    }
+  },
+  {
+    "input": 2,
+    "output": {
+      "name": "Sarah Williams",
+      "email": "sarah.williams@example.com",
+      "age": null,
+      "city": "New York"
+    }
+  }
+]
